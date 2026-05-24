@@ -83,7 +83,6 @@ Concepts:
 - C++
 - NVIDIA GPU Programming
 - Linux
-- Makefile / CMake
-- Nsight Tools
+- Makefile
 
 ---
